@@ -1,0 +1,23 @@
+Date: 2026-05-11 10:13:30
+Contracts checked: 5
+Total critical issues: 8
+
+SUMMARY BY CONTRACT:
+
+contract_1.txt (critical: 0):
+  - no critical issues
+
+contract_2.txt (critical: 3):
+  - missing: REQ_02
+  - risks: RISK_01, RISK_04
+
+contract_3.txt (critical: 0):
+  - no critical issues
+
+contract_4.txt (critical: 2):
+  - missing: REQ_02
+  - risks: RISK_04
+
+contract_5.txt (critical: 3):
+  - missing: REQ_02
+  - risks: RISK_01, RISK_04

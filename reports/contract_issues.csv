@@ -1,0 +1,56 @@
+contract_file,rule_id,rule_type,severity,pattern,status,comment
+contract_1.txt,REQ_01,required,Критично,срок,FOUND,Обязательно указать срок договора
+contract_1.txt,REQ_02,required,Критично,ответственность,FOUND,Прописать ответственность сторон
+contract_1.txt,REQ_03,required,Важно,реквизиты,FOUND,Указать банковские реквизиты
+contract_1.txt,REQ_04,required,Критично,предмет,FOUND,Описать предмет договора
+contract_1.txt,REQ_05,required,Важно,цена,FOUND,Указать стоимость услуг
+contract_1.txt,RISK_01,risk,Критично,в одностороннем порядке,NOT_FOUND,Риск расторжения без согласия
+contract_1.txt,RISK_02,risk,Важно,без уведомления,NOT_FOUND,Риск пропуска сроков
+contract_1.txt,RISK_03,risk,Низкий,штраф,NOT_FOUND,Риск финансовых потерь
+contract_1.txt,RISK_04,risk,Критично,не несет ответственности,NOT_FOUND,Риск отсутствия гарантий
+contract_1.txt,REQ_06,required,Важно,подписи,FOUND,Должны быть подписи сторон
+contract_1.txt,RISK_05,risk,Низкий,форс-мажор,FOUND_RISK,Обстоятельства непреодолимой силы
+contract_2.txt,REQ_01,required,Критично,срок,FOUND,Обязательно указать срок договора
+contract_2.txt,REQ_02,required,Критично,ответственность,MISSING,Прописать ответственность сторон
+contract_2.txt,REQ_03,required,Важно,реквизиты,FOUND,Указать банковские реквизиты
+contract_2.txt,REQ_04,required,Критично,предмет,FOUND,Описать предмет договора
+contract_2.txt,REQ_05,required,Важно,цена,FOUND,Указать стоимость услуг
+contract_2.txt,RISK_01,risk,Критично,в одностороннем порядке,FOUND_RISK,Риск расторжения без согласия
+contract_2.txt,RISK_02,risk,Важно,без уведомления,NOT_FOUND,Риск пропуска сроков
+contract_2.txt,RISK_03,risk,Низкий,штраф,NOT_FOUND,Риск финансовых потерь
+contract_2.txt,RISK_04,risk,Критично,не несет ответственности,FOUND_RISK,Риск отсутствия гарантий
+contract_2.txt,REQ_06,required,Важно,подписи,MISSING,Должны быть подписи сторон
+contract_2.txt,RISK_05,risk,Низкий,форс-мажор,NOT_FOUND,Обстоятельства непреодолимой силы
+contract_3.txt,REQ_01,required,Критично,срок,FOUND,Обязательно указать срок договора
+contract_3.txt,REQ_02,required,Критично,ответственность,FOUND,Прописать ответственность сторон
+contract_3.txt,REQ_03,required,Важно,реквизиты,FOUND,Указать банковские реквизиты
+contract_3.txt,REQ_04,required,Критично,предмет,FOUND,Описать предмет договора
+contract_3.txt,REQ_05,required,Важно,цена,MISSING,Указать стоимость услуг
+contract_3.txt,RISK_01,risk,Критично,в одностороннем порядке,NOT_FOUND,Риск расторжения без согласия
+contract_3.txt,RISK_02,risk,Важно,без уведомления,NOT_FOUND,Риск пропуска сроков
+contract_3.txt,RISK_03,risk,Низкий,штраф,NOT_FOUND,Риск финансовых потерь
+contract_3.txt,RISK_04,risk,Критично,не несет ответственности,NOT_FOUND,Риск отсутствия гарантий
+contract_3.txt,REQ_06,required,Важно,подписи,FOUND,Должны быть подписи сторон
+contract_3.txt,RISK_05,risk,Низкий,форс-мажор,NOT_FOUND,Обстоятельства непреодолимой силы
+contract_4.txt,REQ_01,required,Критично,срок,FOUND,Обязательно указать срок договора
+contract_4.txt,REQ_02,required,Критично,ответственность,MISSING,Прописать ответственность сторон
+contract_4.txt,REQ_03,required,Важно,реквизиты,MISSING,Указать банковские реквизиты
+contract_4.txt,REQ_04,required,Критично,предмет,FOUND,Описать предмет договора
+contract_4.txt,REQ_05,required,Важно,цена,FOUND,Указать стоимость услуг
+contract_4.txt,RISK_01,risk,Критично,в одностороннем порядке,NOT_FOUND,Риск расторжения без согласия
+contract_4.txt,RISK_02,risk,Важно,без уведомления,FOUND_RISK,Риск пропуска сроков
+contract_4.txt,RISK_03,risk,Низкий,штраф,NOT_FOUND,Риск финансовых потерь
+contract_4.txt,RISK_04,risk,Критично,не несет ответственности,FOUND_RISK,Риск отсутствия гарантий
+contract_4.txt,REQ_06,required,Важно,подписи,MISSING,Должны быть подписи сторон
+contract_4.txt,RISK_05,risk,Низкий,форс-мажор,NOT_FOUND,Обстоятельства непреодолимой силы
+contract_5.txt,REQ_01,required,Критично,срок,FOUND,Обязательно указать срок договора
+contract_5.txt,REQ_02,required,Критично,ответственность,MISSING,Прописать ответственность сторон
+contract_5.txt,REQ_03,required,Важно,реквизиты,FOUND,Указать банковские реквизиты
+contract_5.txt,REQ_04,required,Критично,предмет,FOUND,Описать предмет договора
+contract_5.txt,REQ_05,required,Важно,цена,FOUND,Указать стоимость услуг
+contract_5.txt,RISK_01,risk,Критично,в одностороннем порядке,FOUND_RISK,Риск расторжения без согласия
+contract_5.txt,RISK_02,risk,Важно,без уведомления,NOT_FOUND,Риск пропуска сроков
+contract_5.txt,RISK_03,risk,Низкий,штраф,FOUND_RISK,Риск финансовых потерь
+contract_5.txt,RISK_04,risk,Критично,не несет ответственности,FOUND_RISK,Риск отсутствия гарантий
+contract_5.txt,REQ_06,required,Важно,подписи,MISSING,Должны быть подписи сторон
+contract_5.txt,RISK_05,risk,Низкий,форс-мажор,NOT_FOUND,Обстоятельства непреодолимой силы
